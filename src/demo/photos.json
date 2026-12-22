@@ -1,0 +1,31 @@
+{
+  "items": {
+    "Build Your Own": "photos/hero.png",
+    "The Zigzag": "photos/dog-zigzag.png",
+    "Kraut and Brown": "photos/dog-kraut.png",
+    "Chili Cheese": "photos/dog-chili.png",
+    "Fried Onion": "photos/dog-onions.png",
+    "Chip and Pickle": "photos/dog-chips.png",
+    "Bratwurst": "photos/dog-brat.png",
+    "Polish": "photos/dog-polish.png",
+    "Hot Link": "photos/dog-hotlink.png",
+    "Chicken and Apple": "photos/dog-chicken.png",
+    "Plant": "photos/dog-plant.png",
+    "Chicago": "photos/dog-chicago.png",
+    "Detroit Coney": "photos/dog-coney.png",
+    "New York": "photos/dog-newyork.png",
+    "Sonoran": "photos/dog-sonoran.png",
+    "Carolina": "photos/dog-carolina.png",
+    "Seattle": "photos/dog-seattle.png",
+    "Fries": "photos/side-fries.png",
+    "Cheese Curds": "photos/side-curds.png",
+    "Slaw": "photos/side-slaw.png",
+    "Potato Salad": "photos/side-potato.png",
+    "Chili": "photos/side-chili.png",
+    "Custard Cup": "photos/side-custard.png",
+    "Root Beer Float": "photos/drink-float.png",
+    "Root Beer": "photos/drink-rootbeer.png",
+    "Lemonade": "photos/drink-lemonade.png",
+    "Coffee": "photos/drink-coffee.png"
+  }
+}

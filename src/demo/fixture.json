@@ -1,0 +1,2691 @@
+{
+  "format": "restaurant-engine-demo-fixture@1",
+  "source": "Snapshot of restaurant_admin_get_menu / _get_settings / _get_configuration from a local engine database configured by scripts/snapshot-fixture.mjs (fictional data).",
+  "menu": {
+    "locale": "en-US",
+    "currency": "USD",
+    "exponent": 2,
+    "revision": 1,
+    "timeZone": "America/Chicago",
+    "allergens": [
+      {
+        "code": "gluten",
+        "label": "Cereals containing gluten",
+        "usedBy": 22,
+        "builtin": true
+      },
+      {
+        "code": "crustaceans",
+        "label": "Crustaceans",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "eggs",
+        "label": "Eggs",
+        "usedBy": 23,
+        "builtin": true
+      },
+      {
+        "code": "fish",
+        "label": "Fish",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "peanuts",
+        "label": "Peanuts",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "soybeans",
+        "label": "Soybeans",
+        "usedBy": 3,
+        "builtin": true
+      },
+      {
+        "code": "milk",
+        "label": "Milk",
+        "usedBy": 23,
+        "builtin": true
+      },
+      {
+        "code": "nuts",
+        "label": "Tree nuts",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "celery",
+        "label": "Celery",
+        "usedBy": 22,
+        "builtin": true
+      },
+      {
+        "code": "mustard",
+        "label": "Mustard",
+        "usedBy": 22,
+        "builtin": true
+      },
+      {
+        "code": "sesame",
+        "label": "Sesame",
+        "usedBy": 11,
+        "builtin": true
+      },
+      {
+        "code": "sulphites",
+        "label": "Sulphur dioxide and sulphites",
+        "usedBy": 20,
+        "builtin": true
+      },
+      {
+        "code": "lupin",
+        "label": "Lupin",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "molluscs",
+        "label": "Molluscs",
+        "usedBy": 0,
+        "builtin": true
+      }
+    ],
+    "categories": [
+      {
+        "id": "f2125b97-7913-4454-b089-ccd593616b99",
+        "name": "Build your own",
+        "items": [
+          {
+            "id": "8b2a0049-82ca-4c40-844a-5580e8d3073d",
+            "name": "Build Your Own",
+            "image": "photos/hero.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "0aa31059-3f6c-415c-a788-0439f0918f35",
+              "56771f38-0ee8-47fb-94af-cc18ea60d232",
+              "8ade0bf7-10ab-49da-a3cd-99f3b794f596",
+              "ecf96e18-1997-4233-8078-b9d1e8377cea",
+              "c692ea6d-7d41-4561-a5ff-ce6f1fd3ed8b",
+              "1ee3f053-0e34-4dc8-862b-cf7e478da28b"
+            ],
+            "variants": [
+              {
+                "id": "48822f42-ba36-4d0f-8bd9-916fa78a3d79",
+                "name": "One",
+                "price": 695,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "87bd2d63-2c19-4166-a996-1f2c9231b4c6",
+                "name": "A pair",
+                "price": 1290,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.178Z",
+            "categoryId": "f2125b97-7913-4454-b089-ccd593616b99",
+            "description": "Start with a frank, onion and yellow mustard. Change any of it.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T12:43:25.138Z",
+        "description": "Bun, sausage, what goes on it."
+      },
+      {
+        "id": "40c5ff1f-7d6d-414f-92de-fcfc22f7a1e8",
+        "name": "House dogs",
+        "items": [
+          {
+            "id": "7b17cdea-a773-42ec-a532-f91f18fdcd67",
+            "name": "The Zigzag",
+            "image": "photos/dog-zigzag.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "0aa31059-3f6c-415c-a788-0439f0918f35",
+              "8ade0bf7-10ab-49da-a3cd-99f3b794f596",
+              "34ec8ace-e5c3-40dc-8945-5a92a852d39e",
+              "1ee3f053-0e34-4dc8-862b-cf7e478da28b"
+            ],
+            "variants": [
+              {
+                "id": "f829be7a-2d41-45db-8d62-7345e0be6afc",
+                "name": "One",
+                "price": 695,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "29d06941-6562-4667-ae97-c3370de0cba2",
+                "name": "A pair",
+                "price": 1290,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.195Z",
+            "categoryId": "40c5ff1f-7d6d-414f-92de-fcfc22f7a1e8",
+            "description": "Frank, raw onion, yellow mustard end to end.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "eb3ae23a-606e-452e-a07f-9663424f58a6",
+            "name": "Kraut and Brown",
+            "image": "photos/dog-kraut.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "0aa31059-3f6c-415c-a788-0439f0918f35",
+              "8ade0bf7-10ab-49da-a3cd-99f3b794f596",
+              "34ec8ace-e5c3-40dc-8945-5a92a852d39e",
+              "1ee3f053-0e34-4dc8-862b-cf7e478da28b"
+            ],
+            "variants": [
+              {
+                "id": "795e6448-cbbe-4d28-a42d-4f7ac2fe0826",
+                "name": "One",
+                "price": 775,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "8a6c2e92-9c15-4c0f-a337-7d8b83e4ee8e",
+                "name": "A pair",
+                "price": 1450,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.205Z",
+            "categoryId": "40c5ff1f-7d6d-414f-92de-fcfc22f7a1e8",
+            "description": "Warm sauerkraut, coarse brown mustard.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "431eaeef-e694-4089-b9f2-349e9f89ae93",
+            "name": "Chili Cheese",
+            "image": "photos/dog-chili.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "0aa31059-3f6c-415c-a788-0439f0918f35",
+              "8ade0bf7-10ab-49da-a3cd-99f3b794f596",
+              "34ec8ace-e5c3-40dc-8945-5a92a852d39e",
+              "1ee3f053-0e34-4dc8-862b-cf7e478da28b"
+            ],
+            "variants": [
+              {
+                "id": "03453726-5152-4edd-ad0a-08a24e7cb869",
+                "name": "One",
+                "price": 895,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "754c607e-431f-4039-934b-31de5618a60b",
+                "name": "A pair",
+                "price": 1690,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.214Z",
+            "categoryId": "40c5ff1f-7d6d-414f-92de-fcfc22f7a1e8",
+            "description": "Beef chili without beans, cheddar, a little onion.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "5cf30d4a-ee80-444a-83e0-9947776e0b31",
+            "name": "Fried Onion",
+            "image": "photos/dog-onions.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "0aa31059-3f6c-415c-a788-0439f0918f35",
+              "8ade0bf7-10ab-49da-a3cd-99f3b794f596",
+              "34ec8ace-e5c3-40dc-8945-5a92a852d39e",
+              "1ee3f053-0e34-4dc8-862b-cf7e478da28b"
+            ],
+            "variants": [
+              {
+                "id": "c9291dd3-68ba-487c-8924-c8a27bd7ec30",
+                "name": "One",
+                "price": 795,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "7f2f0da5-6723-4b02-979b-93bce4741cb1",
+                "name": "A pair",
+                "price": 1490,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.223Z",
+            "categoryId": "40c5ff1f-7d6d-414f-92de-fcfc22f7a1e8",
+            "description": "Onions cooked in butter until they give up. Brown mustard.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "d9f0bb74-28a8-4fca-8875-79a685e1b3ef",
+            "name": "Chip and Pickle",
+            "image": "photos/dog-chips.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "0aa31059-3f6c-415c-a788-0439f0918f35",
+              "8ade0bf7-10ab-49da-a3cd-99f3b794f596",
+              "34ec8ace-e5c3-40dc-8945-5a92a852d39e",
+              "1ee3f053-0e34-4dc8-862b-cf7e478da28b"
+            ],
+            "variants": [
+              {
+                "id": "63c483fd-0125-4b1c-b9ea-7abc63ddfdc5",
+                "name": "One",
+                "price": 795,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "ca1ebf9c-3586-4da8-93d3-22ed5b2da5c8",
+                "name": "A pair",
+                "price": 1490,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.231Z",
+            "categoryId": "40c5ff1f-7d6d-414f-92de-fcfc22f7a1e8",
+            "description": "Dill pickle, yellow mustard, potato chips crushed on top.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T12:43:25.146Z",
+        "description": "One frank, natural casing, beef and pork. What changes is the top."
+      },
+      {
+        "id": "521dcf7d-e897-4024-bc4c-79ea8aca2060",
+        "name": "Other sausages",
+        "items": [
+          {
+            "id": "b4f03483-c3d7-4c07-af7f-f5e6237ecdcb",
+            "name": "Bratwurst",
+            "image": "photos/dog-brat.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "55ea55c1-599b-4de2-86e7-1999dd519a2b",
+              "34ec8ace-e5c3-40dc-8945-5a92a852d39e",
+              "1ee3f053-0e34-4dc8-862b-cf7e478da28b"
+            ],
+            "variants": [
+              {
+                "id": "7f5f44a3-d322-4416-ad3b-8f27e7bc4ad9",
+                "name": "One",
+                "price": 925,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "2c312bc1-d812-4bf7-b07d-fdea7363fd41",
+                "name": "A pair",
+                "price": 1750,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.245Z",
+            "categoryId": "521dcf7d-e897-4024-bc4c-79ea8aca2060",
+            "description": "Simmered in beer and onions, browned, on a hard roll. Kraut and coarse mustard.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "d81efb95-ecc8-4f29-bee2-f28cb4200a13",
+            "name": "Polish",
+            "image": "photos/dog-polish.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "0aa31059-3f6c-415c-a788-0439f0918f35",
+              "34ec8ace-e5c3-40dc-8945-5a92a852d39e",
+              "1ee3f053-0e34-4dc8-862b-cf7e478da28b"
+            ],
+            "variants": [
+              {
+                "id": "9d75dd7c-d31c-4109-97dd-0c1751af9af1",
+                "name": "One",
+                "price": 925,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "8db9d024-09bc-4782-9782-c116859b05df",
+                "name": "A pair",
+                "price": 1750,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.254Z",
+            "categoryId": "521dcf7d-e897-4024-bc4c-79ea8aca2060",
+            "description": "Smoked, garlicky, scored so the edges crisp. Griddled onions, sport peppers, yellow mustard.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "3a145a1b-787f-483f-b3ad-ee55a18a2431",
+            "name": "Hot Link",
+            "image": "photos/dog-hotlink.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "0aa31059-3f6c-415c-a788-0439f0918f35",
+              "34ec8ace-e5c3-40dc-8945-5a92a852d39e",
+              "1ee3f053-0e34-4dc8-862b-cf7e478da28b"
+            ],
+            "variants": [
+              {
+                "id": "c995f7f1-934d-4728-9185-56fc5c7225a5",
+                "name": "One",
+                "price": 925,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "cf224edb-44d4-4154-9036-c59d6d9769a1",
+                "name": "A pair",
+                "price": 1750,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.271Z",
+            "categoryId": "521dcf7d-e897-4024-bc4c-79ea8aca2060",
+            "description": "Smoked with red chile. Jalapeños and chipotle mayo.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "3c5793c8-1315-457a-9e3a-957dd2e5fb45",
+            "name": "Chicken and Apple",
+            "image": "photos/dog-chicken.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "0aa31059-3f6c-415c-a788-0439f0918f35",
+              "34ec8ace-e5c3-40dc-8945-5a92a852d39e",
+              "1ee3f053-0e34-4dc8-862b-cf7e478da28b"
+            ],
+            "variants": [
+              {
+                "id": "c0aae74c-0d00-4d36-8881-c33a53a1c7bd",
+                "name": "One",
+                "price": 925,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "804a38d3-a99c-4848-be21-8d7e0d17671b",
+                "name": "A pair",
+                "price": 1750,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.286Z",
+            "categoryId": "521dcf7d-e897-4024-bc4c-79ea8aca2060",
+            "description": "Chicken, sage, bits of apple. Slaw and brown mustard.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b917ef0c-26b7-4831-9d83-dcc05ace12bf",
+            "name": "Plant",
+            "image": "photos/dog-plant.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "0aa31059-3f6c-415c-a788-0439f0918f35",
+              "34ec8ace-e5c3-40dc-8945-5a92a852d39e",
+              "1ee3f053-0e34-4dc8-862b-cf7e478da28b"
+            ],
+            "variants": [
+              {
+                "id": "43209db4-609e-44f8-af46-a1c53a1746a1",
+                "name": "One",
+                "price": 875,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "377633b2-aec4-46cd-9636-78d495096c83",
+                "name": "A pair",
+                "price": 1650,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.307Z",
+            "categoryId": "521dcf7d-e897-4024-bc4c-79ea8aca2060",
+            "description": "Soy and wheat, browned on its own end of the steel. Relish, onion, yellow mustard.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T12:43:25.151Z",
+        "description": "Coarser, hotter, lighter, or no meat at all."
+      },
+      {
+        "id": "e32c8a76-8689-43d3-87a2-233a933490b5",
+        "name": "From somewhere else",
+        "items": [
+          {
+            "id": "cd2fcfcb-c038-4a49-84c1-88d8e212ce19",
+            "name": "Chicago",
+            "image": "photos/dog-chicago.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "c95a7d8a-656e-44e6-a6e7-b21773af9f16",
+              "1ee3f053-0e34-4dc8-862b-cf7e478da28b"
+            ],
+            "variants": [
+              {
+                "id": "5c206904-2578-404c-86a4-355810fb6c3a",
+                "name": "One",
+                "price": 895,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "da71a220-6f50-4fe7-be00-840764e7b692",
+                "name": "A pair",
+                "price": 1690,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.319Z",
+            "categoryId": "e32c8a76-8689-43d3-87a2-233a933490b5",
+            "description": "Poppy seed bun, yellow mustard, bright green relish, onion, tomato, dill pickle spear, sport peppers, celery salt. Never ketchup.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "a7dc9916-cc0d-4d83-8ed9-b43a8380789b",
+            "name": "Detroit Coney",
+            "image": "photos/dog-coney.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "c95a7d8a-656e-44e6-a6e7-b21773af9f16",
+              "1ee3f053-0e34-4dc8-862b-cf7e478da28b"
+            ],
+            "variants": [
+              {
+                "id": "cc4754ab-ca8f-432a-9e2c-94f6dcf5826e",
+                "name": "One",
+                "price": 825,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "b5650b50-6189-443e-b246-a40f6a72e8a7",
+                "name": "A pair",
+                "price": 1550,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.329Z",
+            "categoryId": "e32c8a76-8689-43d3-87a2-233a933490b5",
+            "description": "Steamed bun, beef chili with no beans, yellow mustard, chopped onion.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "8b5ed435-b79e-46b2-93a1-363af5b80b01",
+            "name": "New York",
+            "image": "photos/dog-newyork.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "c95a7d8a-656e-44e6-a6e7-b21773af9f16",
+              "1ee3f053-0e34-4dc8-862b-cf7e478da28b"
+            ],
+            "variants": [
+              {
+                "id": "f7660b62-968a-468a-a244-dac2bc897322",
+                "name": "One",
+                "price": 825,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "8cc21bae-b9d3-4b2a-b4f3-329c0e3fd7ec",
+                "name": "A pair",
+                "price": 1550,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.341Z",
+            "categoryId": "e32c8a76-8689-43d3-87a2-233a933490b5",
+            "description": "Sauerkraut, onions stewed in tomato, spicy brown mustard.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "c02a2707-fff7-4316-9bac-2bee69f178a2",
+            "name": "Sonoran",
+            "image": "photos/dog-sonoran.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "c95a7d8a-656e-44e6-a6e7-b21773af9f16",
+              "1ee3f053-0e34-4dc8-862b-cf7e478da28b"
+            ],
+            "variants": [
+              {
+                "id": "ac86add9-d728-4a5a-9816-1739453b5b67",
+                "name": "One",
+                "price": 995,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "785f9b9b-7353-4412-a456-f113d965369f",
+                "name": "A pair",
+                "price": 1890,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.362Z",
+            "categoryId": "e32c8a76-8689-43d3-87a2-233a933490b5",
+            "description": "Wrapped in bacon, soft closed roll, pinto beans, tomato, onion, green salsa, mustard, mayo.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "5ad1eec6-9db7-4e72-8f0b-114e4a07ba69",
+            "name": "Carolina",
+            "image": "photos/dog-carolina.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "c95a7d8a-656e-44e6-a6e7-b21773af9f16",
+              "1ee3f053-0e34-4dc8-862b-cf7e478da28b"
+            ],
+            "variants": [
+              {
+                "id": "086fe1da-a60e-4202-8b23-028d8eede50f",
+                "name": "One",
+                "price": 875,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "d82c08ba-6d94-43c0-8bb7-f65810ed57b4",
+                "name": "A pair",
+                "price": 1650,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.400Z",
+            "categoryId": "e32c8a76-8689-43d3-87a2-233a933490b5",
+            "description": "Mustard, chili, chopped slaw, onion.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "5c42c92e-7b06-4f36-baf7-b72dbd484835",
+            "name": "Seattle",
+            "image": "photos/dog-seattle.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "c95a7d8a-656e-44e6-a6e7-b21773af9f16",
+              "1ee3f053-0e34-4dc8-862b-cf7e478da28b"
+            ],
+            "variants": [
+              {
+                "id": "d47ef80a-bb31-427b-905f-4e9dc2f9d9e4",
+                "name": "One",
+                "price": 925,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "eba497bb-e79e-41ad-b3cd-eb5b44a03e59",
+                "name": "A pair",
+                "price": 1750,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.416Z",
+            "categoryId": "e32c8a76-8689-43d3-87a2-233a933490b5",
+            "description": "Smoked sausage, cream cheese on both sides of the bun, griddled onions, jalapeños.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T12:43:25.156Z",
+        "description": "Made the way they make it there."
+      },
+      {
+        "id": "8b54a91c-6a7d-4c65-ac73-4dac530bab50",
+        "name": "Sides",
+        "items": [
+          {
+            "id": "8608d1c3-5527-4207-89be-af54dbff5dea",
+            "name": "Fries",
+            "image": "photos/side-fries.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "0bd5d9a0-ca9a-4e6c-8f82-d5f3fb8eeacb"
+            ],
+            "variants": [
+              {
+                "id": "a55fac46-870d-48f4-a09a-46c1ac54e53d",
+                "name": "Small tray",
+                "price": 450,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "7e9773d8-96b0-4892-829e-3732a1ee0d53",
+                "name": "Big tray",
+                "price": 750,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "celery",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.427Z",
+            "categoryId": "8b54a91c-6a7d-4c65-ac73-4dac530bab50",
+            "description": "Cut here, skin on, fried twice.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "c5cdbe94-69f9-498a-8419-53728ac86fd0",
+            "name": "Cheese Curds",
+            "image": "photos/side-curds.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "0bd5d9a0-ca9a-4e6c-8f82-d5f3fb8eeacb"
+            ],
+            "variants": [
+              {
+                "id": "13295e1a-f58f-474f-a9b5-e33c26e7be21",
+                "name": "Small tray",
+                "price": 775,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "cee9f4b2-acd4-413c-b1d7-6f62d280d7f3",
+                "name": "Big tray",
+                "price": 1290,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.437Z",
+            "categoryId": "8b54a91c-6a7d-4c65-ac73-4dac530bab50",
+            "description": "White cheddar, thin beer batter. They squeak until they hit the oil.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "baf2d648-29a4-4eab-a839-6abf83901b3f",
+            "name": "Slaw",
+            "image": "photos/side-slaw.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "5d493abc-3fac-43b3-b64a-7634bdbe9287",
+                "name": "Cup",
+                "price": 375,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "8e8362e3-8939-4792-a6ff-666f159d6c7b",
+                "name": "Bowl",
+                "price": 650,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.447Z",
+            "categoryId": "8b54a91c-6a7d-4c65-ac73-4dac530bab50",
+            "description": "Cabbage, carrot, celery seed, not much sugar.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "35d085f0-67fd-443d-b3aa-2e555ef49bcc",
+            "name": "Potato Salad",
+            "image": "photos/side-potato.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "f899d74d-3ff9-4a8d-93d1-e016a355384b",
+                "name": "Cup",
+                "price": 425,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "244ae7cf-d87c-423a-a1eb-3132b4921f0b",
+                "name": "Bowl",
+                "price": 725,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": false,
+            "updatedAt": "2026-12-22T12:43:25.590Z",
+            "categoryId": "8b54a91c-6a7d-4c65-ac73-4dac530bab50",
+            "description": "Egg, celery, dill, yellow mustard.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "e7d7e756-8db2-4793-ad60-2c40e876df72",
+            "name": "Chili",
+            "image": "photos/side-chili.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "36ed6520-0e5f-4aa8-951a-26d73f48a696"
+            ],
+            "variants": [
+              {
+                "id": "f24c0469-1ce3-421e-ad55-1e1a2ae76287",
+                "name": "Cup",
+                "price": 595,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "50a00d8c-35d7-4699-9263-0a507efd65f1",
+                "name": "Bowl",
+                "price": 950,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.470Z",
+            "categoryId": "8b54a91c-6a7d-4c65-ac73-4dac530bab50",
+            "description": "Beef, dried chiles, no beans.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T12:43:25.161Z",
+        "description": "By the tray and by the cup."
+      },
+      {
+        "id": "2006643d-a665-4354-b071-59e4bf4aecc2",
+        "name": "Frozen custard",
+        "items": [
+          {
+            "id": "5d357e14-4159-487f-b060-0c5e5e1da549",
+            "name": "Custard Cup",
+            "image": "photos/side-custard.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "0d389f5b-fe6d-4432-9758-ca8aae71e789"
+            ],
+            "variants": [
+              {
+                "id": "11240be2-4c4a-4b46-9ffa-b307be50c031",
+                "name": "One scoop",
+                "price": 395,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "cecc2c9c-4787-4094-aff1-a47e9a5cacae",
+                "name": "Two scoops",
+                "price": 575,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.481Z",
+            "categoryId": "2006643d-a665-4354-b071-59e4bf4aecc2",
+            "description": "Two scoops, vanilla.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "5e3fc2db-8e53-4e13-a311-b43b14393840",
+            "name": "Root Beer Float",
+            "image": "photos/drink-float.png",
+            "price": 675,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.494Z",
+            "categoryId": "2006643d-a665-4354-b071-59e4bf4aecc2",
+            "description": "A scoop of the custard, root beer around it.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T12:43:25.167Z",
+        "description": "Vanilla. Made in the morning."
+      },
+      {
+        "id": "772f99a9-1f05-4236-9cb2-1852b9c29bb7",
+        "name": "Drinks",
+        "items": [
+          {
+            "id": "fc745c95-484e-437e-8524-91ab1e0f4661",
+            "name": "Root Beer",
+            "image": "photos/drink-rootbeer.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "9cefa99a-6719-45aa-bc58-da6a7826f2f5"
+            ],
+            "variants": [
+              {
+                "id": "dfa2b0a3-b945-44a6-a516-28fd14af9019",
+                "name": "16 oz",
+                "price": 350,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "c6336a65-18b7-4f88-b4c2-ddfa2c80f620",
+                "name": "32 oz",
+                "price": 550,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.506Z",
+            "categoryId": "772f99a9-1f05-4236-9cb2-1852b9c29bb7",
+            "description": "On draft, in a cold mug.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "ea04e115-22fb-4ba5-9e89-6d4d491f2821",
+            "name": "Lemonade",
+            "image": "photos/drink-lemonade.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "9cefa99a-6719-45aa-bc58-da6a7826f2f5"
+            ],
+            "variants": [
+              {
+                "id": "79d414c1-05b1-42ad-8a2c-660f2ff7dcb7",
+                "name": "16 oz",
+                "price": 395,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "39d82b04-ca1d-4445-8f24-b120b98dca92",
+                "name": "32 oz",
+                "price": 625,
+                "available": false,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.517Z",
+            "categoryId": "772f99a9-1f05-4236-9cb2-1852b9c29bb7",
+            "description": "Lemons, sugar, water.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b94c2036-9a93-4e2c-aef8-745f1447ee26",
+            "name": "Coffee",
+            "image": "photos/drink-coffee.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "db8e4dff-f7ee-4652-a369-7ddb50f29544"
+            ],
+            "variants": [
+              {
+                "id": "7aaeadf7-1997-421b-808e-c5487753b420",
+                "name": "Mug",
+                "price": 275,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "df0e61dd-f9f0-467f-8044-0453e2c247fe",
+                "name": "To go, 16 oz",
+                "price": 325,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:43:25.526Z",
+            "categoryId": "772f99a9-1f05-4236-9cb2-1852b9c29bb7",
+            "description": "Black, unless you say.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T12:43:25.173Z",
+        "description": "Cold, cold and hot."
+      }
+    ],
+    "dietaryTags": [
+      {
+        "code": "vegetarian",
+        "label": "Vegetarian",
+        "usedBy": 6,
+        "builtin": true
+      },
+      {
+        "code": "vegan",
+        "label": "Vegan",
+        "usedBy": 2,
+        "builtin": true
+      },
+      {
+        "code": "gluten_free",
+        "label": "Gluten-free",
+        "usedBy": 1,
+        "builtin": true
+      },
+      {
+        "code": "dairy_free",
+        "label": "Dairy-free",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "halal",
+        "label": "Halal",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "kosher",
+        "label": "Kosher",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "spicy",
+        "label": "Spicy",
+        "usedBy": 1,
+        "builtin": true
+      }
+    ],
+    "nextOpening": "2026-12-23T06:00:00.000Z",
+    "modifierGroups": [
+      {
+        "id": "34ec8ace-e5c3-40dc-8945-5a92a852d39e",
+        "max": 3,
+        "min": 0,
+        "name": "Add to it",
+        "usedBy": 10,
+        "options": [
+          {
+            "id": "160e8af6-e174-4a3a-ab35-bb21be4d29f6",
+            "name": "Griddled onions",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "de0bbae3-594e-4020-906d-702d9e1bea99",
+            "name": "Sauerkraut",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "b7f93b3c-a457-4daa-8d1f-fbbe578fcd1b",
+            "name": "Cheddar",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "3d5efdc4-c6c6-4c69-aba3-6aadd972dbab",
+            "name": "Chili",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 175,
+            "availableAgainAt": null
+          },
+          {
+            "id": "5f93cbe4-0e3b-4d45-a9d0-7028dda488ae",
+            "name": "Sport peppers",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          },
+          {
+            "id": "83a426cb-6ba7-4cae-aabe-585b23557330",
+            "name": "Pickled jalapeños",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T12:43:25.092Z",
+        "description": ""
+      },
+      {
+        "id": "1ee3f053-0e34-4dc8-862b-cf7e478da28b",
+        "max": 2,
+        "min": 0,
+        "name": "And a side",
+        "usedBy": 17,
+        "options": [
+          {
+            "id": "92ef4b8e-3776-405d-bd8a-0b0cf129405c",
+            "name": "Fries",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 325,
+            "availableAgainAt": null
+          },
+          {
+            "id": "c63ad123-fa28-4474-a535-c1cd34efaf17",
+            "name": "Cheese curds",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 475,
+            "availableAgainAt": null
+          },
+          {
+            "id": "b228e406-ed98-452a-b62b-6317b49f628c",
+            "name": "Cup of slaw",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 250,
+            "availableAgainAt": null
+          },
+          {
+            "id": "515458c5-76d3-47c1-9921-29a1d3468ae7",
+            "name": "Cup of chili",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 395,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T12:43:25.100Z",
+        "description": "Smaller than the ones on their own."
+      },
+      {
+        "id": "0aa31059-3f6c-415c-a788-0439f0918f35",
+        "max": 1,
+        "min": 1,
+        "name": "Bun",
+        "usedBy": 10,
+        "options": [
+          {
+            "id": "9c0fdfa6-686b-45c8-84cc-ff29cf0b178b",
+            "name": "Soft bun",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "8abaf2ca-e91b-4f90-9c53-314b1d77f623",
+            "name": "Poppy seed bun",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "6d959e16-a8c5-4882-837f-266941bc0948",
+            "name": "Pretzel bun",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 125,
+            "availableAgainAt": null
+          },
+          {
+            "id": "4e5ed0d0-abe6-43a0-94ce-4e65da102ca6",
+            "name": "Gluten-free bun",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 175,
+            "availableAgainAt": null
+          },
+          {
+            "id": "d2eea34c-0940-4f0b-ba9f-40405f7e608a",
+            "name": "No bun, in a tray",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T12:43:25.014Z",
+        "description": ""
+      },
+      {
+        "id": "8ade0bf7-10ab-49da-a3cd-99f3b794f596",
+        "max": 1,
+        "min": 1,
+        "name": "Cooked",
+        "usedBy": 6,
+        "options": [
+          {
+            "id": "b4f49a5c-6d06-49de-8fbb-ee377eb4f0f0",
+            "name": "On the flat-top",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "8033cf24-4ca1-44d5-ae87-f3b8c1169091",
+            "name": "Charred hard",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "8c7b3560-8e15-4f59-80d6-c9e1085b82f0",
+            "name": "Simmered, no color",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T12:43:25.061Z",
+        "description": ""
+      },
+      {
+        "id": "9cefa99a-6719-45aa-bc58-da6a7826f2f5",
+        "max": 1,
+        "min": 1,
+        "name": "Ice",
+        "usedBy": 2,
+        "options": [
+          {
+            "id": "5e40cd54-ceba-4de9-a847-c1f3a9e5a31a",
+            "name": "Ice",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "9195cc8b-f5ef-46ca-a3fa-f8d1c249d0b6",
+            "name": "Light ice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "eb55fe48-6014-4c63-bc12-60e178b3b73e",
+            "name": "No ice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T12:43:25.127Z",
+        "description": ""
+      },
+      {
+        "id": "db8e4dff-f7ee-4652-a369-7ddb50f29544",
+        "max": 2,
+        "min": 0,
+        "name": "In it",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "e9dc6b05-ddd6-49dc-8c67-8f8697aa6de7",
+            "name": "Cream",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "0f3eb939-c89a-4b20-a990-8d53405b06bf",
+            "name": "Oat milk",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          },
+          {
+            "id": "0cc46092-38ac-4b2c-a3be-25b3eb45c07e",
+            "name": "Sugar",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T12:43:25.132Z",
+        "description": ""
+      },
+      {
+        "id": "0d389f5b-fe6d-4432-9758-ca8aae71e789",
+        "max": 2,
+        "min": 0,
+        "name": "On top",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "1d1f3668-7d46-4181-8a23-aa1bc2e31e27",
+            "name": "Hot fudge",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "9584c7ec-24a5-48f8-955c-409e1a833dda",
+            "name": "Sour cherries",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "a82d2fd2-ee91-4d54-8d69-36d36c87d280",
+            "name": "Crushed pretzels",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T12:43:25.121Z",
+        "description": ""
+      },
+      {
+        "id": "36ed6520-0e5f-4aa8-951a-26d73f48a696",
+        "max": 3,
+        "min": 0,
+        "name": "On top",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "ae324203-60c3-47f3-926f-6cf68a8d8b12",
+            "name": "Cheddar",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "db18ea74-622a-4fbf-9701-0fdbef0aa3ed",
+            "name": "Raw onion",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "6430c0f9-bc26-4030-8590-f19178c90726",
+            "name": "Pickled jalapeños",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T12:43:25.114Z",
+        "description": ""
+      },
+      {
+        "id": "55ea55c1-599b-4de2-86e7-1999dd519a2b",
+        "max": 1,
+        "min": 1,
+        "name": "Roll",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "4949481c-7473-4abd-9e71-9a0b5ca6664d",
+            "name": "Hard roll",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "523cb254-ced0-4be3-88cb-7759cd150eab",
+            "name": "Soft bun",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "ce7299f5-f616-4c31-876b-d214ede18fba",
+            "name": "Pretzel bun",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 125,
+            "availableAgainAt": null
+          },
+          {
+            "id": "343095b2-f855-4470-88bd-b031ce339b55",
+            "name": "Gluten-free bun",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 175,
+            "availableAgainAt": null
+          },
+          {
+            "id": "525196ad-2de8-43a9-9fd2-7fe9ce52864b",
+            "name": "No bun, in a tray",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T12:43:25.031Z",
+        "description": ""
+      },
+      {
+        "id": "c692ea6d-7d41-4561-a5ff-ce6f1fd3ed8b",
+        "max": 3,
+        "min": 0,
+        "name": "Sauce",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "3c40ccc6-80c8-49ba-a3a5-198fc9b5a0dd",
+            "name": "Yellow mustard",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "6241edea-d2fd-4860-9b48-6283bb72ee39",
+            "name": "Brown mustard",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "08fcf025-2c3d-4209-981d-d2541c92d870",
+            "name": "Ketchup",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "82c71f0f-a32b-47a5-b4b7-51a5ba060b93",
+            "name": "Mayo",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "b8738935-f83f-428e-a9f9-e9e80b1d28ee",
+            "name": "Chipotle mayo",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T12:43:25.084Z",
+        "description": "Up to three lines."
+      },
+      {
+        "id": "56771f38-0ee8-47fb-94af-cc18ea60d232",
+        "max": 1,
+        "min": 1,
+        "name": "Sausage",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "168189bd-481f-4d4e-9e24-0966f720d269",
+            "name": "Natural casing frank",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "441f3944-0a9e-4d3c-8f8b-c39f251ca378",
+            "name": "Bratwurst",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 150,
+            "availableAgainAt": null
+          },
+          {
+            "id": "b72c4d95-3513-4c51-afa1-8e4a60091291",
+            "name": "Polish",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 150,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f3e1e99e-fdc7-429f-8faa-3095553cf82a",
+            "name": "Hot link",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 150,
+            "availableAgainAt": null
+          },
+          {
+            "id": "60e9fbca-9357-429c-b0f7-cf43a96f9ff1",
+            "name": "Chicken and apple",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 150,
+            "availableAgainAt": null
+          },
+          {
+            "id": "0b0a0766-349c-404b-bebb-849f4416102a",
+            "name": "Plant sausage",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T12:43:25.051Z",
+        "description": ""
+      },
+      {
+        "id": "c95a7d8a-656e-44e6-a6e7-b21773af9f16",
+        "max": 1,
+        "min": 0,
+        "name": "Swap the bun",
+        "usedBy": 6,
+        "options": [
+          {
+            "id": "79743188-a92e-4d1b-b61e-77e94cf5fc0e",
+            "name": "Gluten-free bun",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 175,
+            "availableAgainAt": null
+          },
+          {
+            "id": "4163716c-e268-438b-a179-1ae8a39370c0",
+            "name": "No bun, in a tray",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T12:43:25.041Z",
+        "description": "It comes in the right one. This is if you can’t have it."
+      },
+      {
+        "id": "0bd5d9a0-ca9a-4e6c-8f82-d5f3fb8eeacb",
+        "max": 3,
+        "min": 0,
+        "name": "To dip in",
+        "usedBy": 2,
+        "options": [
+          {
+            "id": "8b79bf47-94e6-4a25-aa2f-89b90d8db452",
+            "name": "Yellow mustard",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "4b1bb10a-077a-4823-9316-72a87e89c9bb",
+            "name": "Brown mustard",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "ac2e354d-e434-4289-9391-9c0b10ef922c",
+            "name": "Ketchup",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "989d86bd-fdd1-4022-b77b-821a2c2aba29",
+            "name": "Chipotle mayo",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T12:43:25.107Z",
+        "description": ""
+      },
+      {
+        "id": "ecf96e18-1997-4233-8078-b9d1e8377cea",
+        "max": 5,
+        "min": 0,
+        "name": "Toppings",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "4ed7871f-786c-4432-9074-c4d4a86586e9",
+            "name": "Raw onion",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "34ed9f96-10df-45ac-96fa-4314c46da0a0",
+            "name": "Griddled onions",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "4a9bc2b4-e0c3-434a-9dcc-374eeba52648",
+            "name": "Sauerkraut",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "cbaa97f1-8fb6-4a25-bf17-a69be1393b66",
+            "name": "Green relish",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f38d6ffe-531c-4007-be4f-948cd61aea53",
+            "name": "Dill pickle spear",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          },
+          {
+            "id": "74f88a99-e2cf-45a8-9a23-6c04ba90b002",
+            "name": "Tomato",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          },
+          {
+            "id": "bef39cff-9c40-4956-920b-cd781b5a975a",
+            "name": "Sport peppers",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          },
+          {
+            "id": "20e693ad-4657-47d4-b8fe-b391159a6259",
+            "name": "Pickled jalapeños",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          },
+          {
+            "id": "5ade2f70-1242-43b4-82eb-fa3434e88a46",
+            "name": "Chili",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 175,
+            "availableAgainAt": null
+          },
+          {
+            "id": "b5e0976f-b364-41ee-8e5b-9bc49985392d",
+            "name": "Cheddar",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "0fae312c-94ec-407c-84ba-7389bc6bb5fa",
+            "name": "Slaw",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "b1eb0bcd-99d0-4624-8a49-2f55d31eba01",
+            "name": "Potato chips",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T12:43:25.070Z",
+        "description": "Up to five. It gets hard to hold after that."
+      }
+    ]
+  },
+  "settings": {
+    "businessName": "Zigzag Franks",
+    "phone": "+14145550142",
+    "email": "hello@zigzag-franks.example",
+    "addressLine1": "2417 Linnet Avenue",
+    "addressLine2": null,
+    "locality": "Milwaukee",
+    "region": "WI",
+    "postcode": "53207",
+    "countryCode": "US",
+    "currency": "USD",
+    "locale": "en-US",
+    "timeZone": "America/Chicago",
+    "taxMode": "exclusive",
+    "taxRatePpm": 79000,
+    "taxLabel": "Sales tax",
+    "taxDeliveryFee": false,
+    "acceptanceMode": "manual",
+    "acceptanceExpiryMinutes": 10,
+    "emailRequired": true,
+    "pickupEnabled": true,
+    "pickupPrepMinutes": 15,
+    "pickupMinimum": 0,
+    "deliveryEnabled": true,
+    "deliveryPrepMinutes": 35,
+    "laterTodayEnabled": true,
+    "scheduledDaysAhead": 3,
+    "slotMinutes": 15,
+    "slotCapacity": null,
+    "maxLines": 30,
+    "maxQuantityPerLine": 50,
+    "maxItemsPerOrder": 200,
+    "maxOpenOrdersPerPhone": 3,
+    "ordersPerHourCap": 200,
+    "retentionDays": 90,
+    "trackingAccessDays": 7
+  },
+  "configuration": {
+    "hours": {
+      "opening": [
+        {
+          "opens": "11:00",
+          "closes": "20:00",
+          "weekday": 2
+        },
+        {
+          "opens": "11:00",
+          "closes": "20:00",
+          "weekday": 3
+        },
+        {
+          "opens": "11:00",
+          "closes": "22:00",
+          "weekday": 4
+        },
+        {
+          "opens": "11:00",
+          "closes": "22:00",
+          "weekday": 5
+        },
+        {
+          "opens": "11:00",
+          "closes": "22:00",
+          "weekday": 6
+        },
+        {
+          "opens": "11:00",
+          "closes": "18:00",
+          "weekday": 7
+        }
+      ],
+      "ordering": [
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 1
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 2
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 3
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 4
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 5
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 6
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 7
+        }
+      ]
+    },
+    "closures": [],
+    "deliveryZones": [
+      {
+        "id": "0a1fc39f-fd8e-47c2-8937-7e6806a046bc",
+        "fee": 299,
+        "name": "Bay View",
+        "active": true,
+        "minimum": 1500,
+        "freeOver": 4500,
+        "postcodes": [],
+        "updatedAt": "2026-12-22T12:43:24.969Z"
+      },
+      {
+        "id": "584286bb-616b-4235-b4bc-8af5bc9b97ff",
+        "fee": 399,
+        "name": "Walker’s Point",
+        "active": true,
+        "minimum": 2000,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "53204"
+          }
+        ],
+        "updatedAt": "2026-12-22T12:43:24.978Z"
+      },
+      {
+        "id": "709b2b49-230b-42d9-a138-f6e1e01179c6",
+        "fee": 549,
+        "name": "Third Ward & Yankee Hill",
+        "active": true,
+        "minimum": 2500,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "53202"
+          }
+        ],
+        "updatedAt": "2026-12-22T12:43:24.986Z"
+      },
+      {
+        "id": "11bb0534-954b-4e27-bebc-23f223099a0e",
+        "fee": 699,
+        "name": "Riverwest",
+        "active": false,
+        "minimum": 3500,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "53212"
+          }
+        ],
+        "updatedAt": "2026-12-22T12:43:24.994Z"
+      }
+    ],
+    "paymentMethods": [
+      {
+        "code": "cash",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "card_in_person",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "online",
+        "kind": "online",
+        "pickup": true,
+        "enabled": false,
+        "delivery": true,
+        "available": false
+      }
+    ]
+  }
+}

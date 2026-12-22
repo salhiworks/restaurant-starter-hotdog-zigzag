@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- These words match the content defaults (src/content/schema.ts) and the restaurant's settings.
+         A real restaurant changes them here once, before its first deploy (CUSTOMIZE.md). -->
+    <title>Zigzag Franks — natural casing franks and sausages in Milwaukee</title>
+    <meta name="description" content="Franks, bratwurst and other sausages in Milwaukee, Wisconsin, with mustard from one end to the other. Build your own and order online for pickup or delivery.">
+    <meta name="theme-color" content="#b4c4cf">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Zigzag Franks">
+    <meta property="og:title" content="Zigzag Franks — follow the mustard">
+    <meta property="og:description" content="It goes to the menu. Order online for pickup or delivery in Milwaukee, Wisconsin.">
+    <meta property="og:image" content="/photos/share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="A long glossy sausage in a soft bun with one thick zigzag of yellow mustard">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <!-- The hot dog on the first screen is the largest picture on the home page: fetch it first. -->
+    <link rel="preload" as="image" type="image/avif" href="/photos/hero.1600w.avif" imagesrcset="/photos/hero.900w.avif 900w, /photos/hero.1600w.avif 1600w, /photos/hero.2688w.avif 2688w" imagesizes="(max-width: 699px) 200vw, 104vw" fetchpriority="high">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Zigzag Franks",
+        "servesCuisine": ["Hot dogs", "Sausages", "American"],
+        "telephone": "+1-414-555-0142",
+        "email": "hello@zigzag-franks.example",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2417 Linnet Avenue",
+          "addressLocality": "Milwaukee",
+          "addressRegion": "WI",
+          "postalCode": "53207",
+          "addressCountry": "US"
+        },
+        "acceptsReservations": false,
+        "hasMenu": "/menu"
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

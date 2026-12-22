@@ -1,0 +1,271 @@
+{
+  "photos/hero.png": [
+    900,
+    1600,
+    2688
+  ],
+  "photos/dog-zigzag.png": [
+    480,
+    900,
+    1400,
+    1800
+  ],
+  "photos/dog-kraut.png": [
+    480,
+    900,
+    1400,
+    1800
+  ],
+  "photos/dog-chili.png": [
+    480,
+    900,
+    1400,
+    1800
+  ],
+  "photos/dog-onions.png": [
+    480,
+    900,
+    1400,
+    1800
+  ],
+  "photos/dog-chips.png": [
+    480,
+    900,
+    1400,
+    1800
+  ],
+  "photos/dog-brat.png": [
+    480,
+    900,
+    1400,
+    1800
+  ],
+  "photos/dog-polish.png": [
+    480,
+    900,
+    1400,
+    1800
+  ],
+  "photos/dog-hotlink.png": [
+    480,
+    900,
+    1400,
+    1800
+  ],
+  "photos/dog-chicken.png": [
+    480,
+    900,
+    1400,
+    1800
+  ],
+  "photos/dog-plant.png": [
+    480,
+    900,
+    1400,
+    1800
+  ],
+  "photos/dog-chicago.png": [
+    480,
+    900,
+    1400,
+    1800
+  ],
+  "photos/dog-coney.png": [
+    480,
+    900,
+    1400,
+    1800
+  ],
+  "photos/dog-newyork.png": [
+    480,
+    900,
+    1400,
+    1800
+  ],
+  "photos/dog-sonoran.png": [
+    480,
+    900,
+    1400,
+    1800
+  ],
+  "photos/dog-carolina.png": [
+    480,
+    900,
+    1400,
+    1800
+  ],
+  "photos/dog-seattle.png": [
+    480,
+    900,
+    1400,
+    1800
+  ],
+  "photos/layer-bun.png": [
+    640,
+    1100,
+    1600
+  ],
+  "photos/layer-bun-poppy.png": [
+    640,
+    1100,
+    1600
+  ],
+  "photos/layer-bun-pretzel.png": [
+    640,
+    1100,
+    1600
+  ],
+  "photos/layer-frank.png": [
+    640,
+    1100,
+    1600
+  ],
+  "photos/layer-brat.png": [
+    640,
+    1100,
+    1600
+  ],
+  "photos/layer-polish.png": [
+    640,
+    1100,
+    1600
+  ],
+  "photos/layer-hotlink.png": [
+    640,
+    1100,
+    1600
+  ],
+  "photos/layer-chicken.png": [
+    640,
+    1100,
+    1600
+  ],
+  "photos/layer-plant.png": [
+    640,
+    1100,
+    1600
+  ],
+  "photos/layer-onion.png": [
+    640,
+    1100,
+    1600
+  ],
+  "photos/layer-griddled.png": [
+    640,
+    1100,
+    1600
+  ],
+  "photos/layer-kraut.png": [
+    640,
+    1100,
+    1600
+  ],
+  "photos/layer-relish.png": [
+    640,
+    1100,
+    1600
+  ],
+  "photos/layer-tomato.png": [
+    640,
+    1100,
+    1600
+  ],
+  "photos/layer-pickle.png": [
+    640,
+    1100,
+    1600
+  ],
+  "photos/layer-sport.png": [
+    640,
+    1100,
+    1600
+  ],
+  "photos/layer-jalapeno.png": [
+    640,
+    1100,
+    1600
+  ],
+  "photos/layer-chili.png": [
+    640,
+    1100,
+    1600
+  ],
+  "photos/layer-cheddar.png": [
+    640,
+    1100,
+    1600
+  ],
+  "photos/layer-slaw.png": [
+    640,
+    1100,
+    1600
+  ],
+  "photos/layer-chips.png": [
+    640,
+    1100,
+    1600
+  ],
+  "photos/side-fries.png": [
+    300,
+    600,
+    900
+  ],
+  "photos/side-curds.png": [
+    300,
+    600,
+    900
+  ],
+  "photos/side-slaw.png": [
+    260,
+    480,
+    640
+  ],
+  "photos/side-potato.png": [
+    260,
+    480,
+    640
+  ],
+  "photos/side-chili.png": [
+    260,
+    480,
+    640
+  ],
+  "photos/side-custard.png": [
+    260,
+    480,
+    640
+  ],
+  "photos/drink-rootbeer.png": [
+    320,
+    560,
+    760
+  ],
+  "photos/drink-lemonade.png": [
+    320,
+    560,
+    760
+  ],
+  "photos/drink-coffee.png": [
+    320,
+    560,
+    760
+  ],
+  "photos/drink-float.png": [
+    320,
+    560,
+    760
+  ],
+  "photos/griddle.jpg": [
+    640,
+    1200,
+    2400
+  ],
+  "photos/shop.jpg": [
+    640,
+    1200,
+    2048
+  ],
+  "photos/share.jpg": [
+    600
+  ]
+}

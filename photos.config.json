@@ -1,0 +1,779 @@
+{
+ "note": "Crops for scripts/process-photos.mjs. Masters live outside git in masters/hotdog-zigzag (see PHOTOS.md). Every photo here was generated with AI on the owner's Higgsfield account; a real restaurant replaces them with its own. The dogs and the builder layers share one 9:4 frame, so they stack and line up.",
+ "photos": [
+  {
+   "name": "hero",
+   "master": "generated/hero-cut",
+   "ratio": "2688:1344",
+   "width": 2688,
+   "widths": [
+    900,
+    1600,
+    2688
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A long natural-casing sausage with a blistered, glossy skin in a soft open bun, seen from straight above"
+  },
+  {
+   "name": "dog-zigzag",
+   "master": "generated/dog-zigzag",
+   "ratio": "1800:800",
+   "width": 1800,
+   "widths": [
+    480,
+    900,
+    1400,
+    1800
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A frank in a soft bun with chopped raw onion and one zigzag of yellow mustard"
+  },
+  {
+   "name": "dog-kraut",
+   "master": "generated/dog-kraut",
+   "ratio": "1800:800",
+   "width": 1800,
+   "widths": [
+    480,
+    900,
+    1400,
+    1800
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A frank in a soft bun with sauerkraut and a line of coarse brown mustard"
+  },
+  {
+   "name": "dog-chili",
+   "master": "generated/dog-chili",
+   "ratio": "1800:800",
+   "width": 1800,
+   "widths": [
+    480,
+    900,
+    1400,
+    1800
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A frank in a soft bun under beef chili, shredded cheddar and a little onion"
+  },
+  {
+   "name": "dog-onions",
+   "master": "generated/dog-onions",
+   "ratio": "1800:800",
+   "width": 1800,
+   "widths": [
+    480,
+    900,
+    1400,
+    1800
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A frank in a soft bun with griddled onions and brown mustard"
+  },
+  {
+   "name": "dog-chips",
+   "master": "generated/dog-chips",
+   "ratio": "1800:800",
+   "width": 1800,
+   "widths": [
+    480,
+    900,
+    1400,
+    1800
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A frank in a soft bun with pickle slices, yellow mustard and crushed potato chips"
+  },
+  {
+   "name": "dog-brat",
+   "master": "generated/dog-brat",
+   "ratio": "1800:800",
+   "width": 1800,
+   "widths": [
+    480,
+    900,
+    1400,
+    1800
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A thick griddled bratwurst in a hard roll with sauerkraut, onions and coarse mustard"
+  },
+  {
+   "name": "dog-polish",
+   "master": "generated/dog-polish",
+   "ratio": "1800:800",
+   "width": 1800,
+   "widths": [
+    480,
+    900,
+    1400,
+    1800
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A scored Polish sausage in a bun with griddled onions, yellow mustard and two sport peppers"
+  },
+  {
+   "name": "dog-hotlink",
+   "master": "generated/dog-hotlink",
+   "ratio": "1800:800",
+   "width": 1800,
+   "widths": [
+    480,
+    900,
+    1400,
+    1800
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A coarse red smoked sausage in a bun with jalapeño rings and chipotle mayo"
+  },
+  {
+   "name": "dog-chicken",
+   "master": "generated/dog-chicken",
+   "ratio": "1800:800",
+   "width": 1800,
+   "widths": [
+    480,
+    900,
+    1400,
+    1800
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A pale chicken and apple sausage in a bun with creamy slaw and brown mustard"
+  },
+  {
+   "name": "dog-plant",
+   "master": "generated/dog-plant",
+   "ratio": "1800:800",
+   "width": 1800,
+   "widths": [
+    480,
+    900,
+    1400,
+    1800
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A plant-based sausage in a bun with green relish, onion and yellow mustard"
+  },
+  {
+   "name": "dog-chicago",
+   "master": "generated/dog-chicago",
+   "ratio": "1800:800",
+   "width": 1800,
+   "widths": [
+    480,
+    900,
+    1400,
+    1800
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A frank in a poppy seed bun with yellow mustard, bright green relish, onion, tomato, a pickle spear and sport peppers"
+  },
+  {
+   "name": "dog-coney",
+   "master": "generated/dog-coney",
+   "ratio": "1800:800",
+   "width": 1800,
+   "widths": [
+    480,
+    900,
+    1400,
+    1800
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A slim frank in a steamed bun under beanless chili, two lines of yellow mustard and chopped onion"
+  },
+  {
+   "name": "dog-newyork",
+   "master": "generated/dog-newyork",
+   "ratio": "1800:800",
+   "width": 1800,
+   "widths": [
+    480,
+    900,
+    1400,
+    1800
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A frank in a bun with sauerkraut, onions in tomato sauce and brown mustard"
+  },
+  {
+   "name": "dog-sonoran",
+   "master": "generated/dog-sonoran",
+   "ratio": "1800:800",
+   "width": 1800,
+   "widths": [
+    480,
+    900,
+    1400,
+    1800
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A bacon-wrapped frank in a soft closed roll with pinto beans, tomato, onion, green salsa, mustard and mayo"
+  },
+  {
+   "name": "dog-carolina",
+   "master": "generated/dog-carolina",
+   "ratio": "1800:800",
+   "width": 1800,
+   "widths": [
+    480,
+    900,
+    1400,
+    1800
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A frank in a bun with mustard, chili, chopped slaw and onion"
+  },
+  {
+   "name": "dog-seattle",
+   "master": "generated/dog-seattle",
+   "ratio": "1800:800",
+   "width": 1800,
+   "widths": [
+    480,
+    900,
+    1400,
+    1800
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A smoked sausage in a bun spread with cream cheese, with griddled onions and jalapeño"
+  },
+  {
+   "name": "layer-bun",
+   "master": "generated/layer-bun",
+   "ratio": "1800:800",
+   "width": 1600,
+   "widths": [
+    640,
+    1100,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": ""
+  },
+  {
+   "name": "layer-bun-poppy",
+   "master": "generated/layer-bun-poppy",
+   "ratio": "1800:800",
+   "width": 1600,
+   "widths": [
+    640,
+    1100,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": ""
+  },
+  {
+   "name": "layer-bun-pretzel",
+   "master": "generated/layer-bun-pretzel",
+   "ratio": "1800:800",
+   "width": 1600,
+   "widths": [
+    640,
+    1100,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": ""
+  },
+  {
+   "name": "layer-frank",
+   "master": "generated/layer-frank",
+   "ratio": "1800:800",
+   "width": 1600,
+   "widths": [
+    640,
+    1100,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": ""
+  },
+  {
+   "name": "layer-brat",
+   "master": "generated/layer-brat",
+   "ratio": "1800:800",
+   "width": 1600,
+   "widths": [
+    640,
+    1100,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": ""
+  },
+  {
+   "name": "layer-polish",
+   "master": "generated/layer-polish",
+   "ratio": "1800:800",
+   "width": 1600,
+   "widths": [
+    640,
+    1100,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": ""
+  },
+  {
+   "name": "layer-hotlink",
+   "master": "generated/layer-hotlink",
+   "ratio": "1800:800",
+   "width": 1600,
+   "widths": [
+    640,
+    1100,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": ""
+  },
+  {
+   "name": "layer-chicken",
+   "master": "generated/layer-chicken",
+   "ratio": "1800:800",
+   "width": 1600,
+   "widths": [
+    640,
+    1100,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": ""
+  },
+  {
+   "name": "layer-plant",
+   "master": "generated/layer-plant",
+   "ratio": "1800:800",
+   "width": 1600,
+   "widths": [
+    640,
+    1100,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": ""
+  },
+  {
+   "name": "layer-onion",
+   "master": "generated/layer-onion",
+   "ratio": "1800:800",
+   "width": 1600,
+   "widths": [
+    640,
+    1100,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": ""
+  },
+  {
+   "name": "layer-griddled",
+   "master": "generated/layer-griddled",
+   "ratio": "1800:800",
+   "width": 1600,
+   "widths": [
+    640,
+    1100,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": ""
+  },
+  {
+   "name": "layer-kraut",
+   "master": "generated/layer-kraut",
+   "ratio": "1800:800",
+   "width": 1600,
+   "widths": [
+    640,
+    1100,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": ""
+  },
+  {
+   "name": "layer-relish",
+   "master": "generated/layer-relish",
+   "ratio": "1800:800",
+   "width": 1600,
+   "widths": [
+    640,
+    1100,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": ""
+  },
+  {
+   "name": "layer-tomato",
+   "master": "generated/layer-tomato",
+   "ratio": "1800:800",
+   "width": 1600,
+   "widths": [
+    640,
+    1100,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": ""
+  },
+  {
+   "name": "layer-pickle",
+   "master": "generated/layer-pickle",
+   "ratio": "1800:800",
+   "width": 1600,
+   "widths": [
+    640,
+    1100,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": ""
+  },
+  {
+   "name": "layer-sport",
+   "master": "generated/layer-sport",
+   "ratio": "1800:800",
+   "width": 1600,
+   "widths": [
+    640,
+    1100,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": ""
+  },
+  {
+   "name": "layer-jalapeno",
+   "master": "generated/layer-jalapeno",
+   "ratio": "1800:800",
+   "width": 1600,
+   "widths": [
+    640,
+    1100,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": ""
+  },
+  {
+   "name": "layer-chili",
+   "master": "generated/layer-chili",
+   "ratio": "1800:800",
+   "width": 1600,
+   "widths": [
+    640,
+    1100,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": ""
+  },
+  {
+   "name": "layer-cheddar",
+   "master": "generated/layer-cheddar",
+   "ratio": "1800:800",
+   "width": 1600,
+   "widths": [
+    640,
+    1100,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": ""
+  },
+  {
+   "name": "layer-slaw",
+   "master": "generated/layer-slaw",
+   "ratio": "1800:800",
+   "width": 1600,
+   "widths": [
+    640,
+    1100,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": ""
+  },
+  {
+   "name": "layer-chips",
+   "master": "generated/layer-chips",
+   "ratio": "1800:800",
+   "width": 1600,
+   "widths": [
+    640,
+    1100,
+    1600
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": ""
+  },
+  {
+   "name": "side-fries",
+   "master": "generated/side-fries",
+   "ratio": "1000:1300",
+   "width": 900,
+   "widths": [
+    300,
+    600,
+    900
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A paper tray of hand-cut fries with the skin on and coarse salt"
+  },
+  {
+   "name": "side-curds",
+   "master": "generated/side-curds",
+   "ratio": "1000:1300",
+   "width": 900,
+   "widths": [
+    300,
+    600,
+    900
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A paper tray of battered fried cheese curds, one pulled open"
+  },
+  {
+   "name": "side-slaw",
+   "master": "generated/side-slaw",
+   "ratio": "640:680",
+   "width": 640,
+   "widths": [
+    260,
+    480,
+    640
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A paper cup of creamy cabbage slaw with carrot"
+  },
+  {
+   "name": "side-potato",
+   "master": "generated/side-potato",
+   "ratio": "640:680",
+   "width": 640,
+   "widths": [
+    260,
+    480,
+    640
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A paper cup of potato salad with egg, celery, dill and mustard"
+  },
+  {
+   "name": "side-chili",
+   "master": "generated/side-chili",
+   "ratio": "640:680",
+   "width": 640,
+   "widths": [
+    260,
+    480,
+    640
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A paper cup of beef chili with cheddar and onion"
+  },
+  {
+   "name": "side-custard",
+   "master": "generated/side-custard",
+   "ratio": "640:680",
+   "width": 640,
+   "widths": [
+    260,
+    480,
+    640
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A paper cup with two scoops of vanilla frozen custard"
+  },
+  {
+   "name": "drink-rootbeer",
+   "master": "generated/drink-rootbeer",
+   "ratio": "800:680",
+   "width": 760,
+   "widths": [
+    320,
+    560,
+    760
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A glass mug of root beer with foam, from above"
+  },
+  {
+   "name": "drink-lemonade",
+   "master": "generated/drink-lemonade",
+   "ratio": "800:680",
+   "width": 760,
+   "widths": [
+    320,
+    560,
+    760
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A glass of cloudy lemonade with ice and a slice of lemon, from above"
+  },
+  {
+   "name": "drink-coffee",
+   "master": "generated/drink-coffee",
+   "ratio": "800:680",
+   "width": 760,
+   "widths": [
+    320,
+    560,
+    760
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A stoneware mug of black coffee, from above"
+  },
+  {
+   "name": "drink-float",
+   "master": "generated/drink-float",
+   "ratio": "800:680",
+   "width": 760,
+   "widths": [
+    320,
+    560,
+    760
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A glass mug of root beer with a scoop of frozen custard, from above"
+  },
+  {
+   "name": "griddle",
+   "master": "generated/griddle",
+   "ratio": "2688:1520",
+   "width": 2400,
+   "widths": [
+    640,
+    1200,
+    2400
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "A flat-top seen from above, covered with browned sausages and onions"
+  },
+  {
+   "name": "shop",
+   "master": "generated/shop",
+   "ratio": "3:2",
+   "width": 2048,
+   "widths": [
+    640,
+    1200,
+    2048
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "A small cream-brick corner shop with a blank blue sign board and snow along the wall"
+  },
+  {
+   "name": "share",
+   "master": "generated/share",
+   "ratio": "1200:630",
+   "width": 1200,
+   "widths": [
+    600
+   ],
+   "alt": "A long glossy sausage in a soft bun with one thick zigzag of yellow mustard"
+  }
+ ]
+}
