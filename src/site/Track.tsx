@@ -6,7 +6,7 @@ import { readTrackingToken, trackingPath, type OrderStatus, type TrackedOrder } 
 import { useReadable, useTracking } from '@profitstudio/restaurant-engine/react';
 import { client, demo, isSimulated } from '../lib/engine';
 import { money, phone, timeIn } from '../lib/format';
-import { Link } from '../lib/router';
+import { Link, onNavigate } from '../lib/router';
 import { menu, myOrders } from '../lib/store';
 import { Line } from './Checkout';
 import { Line as Mustard, Stop } from './Line';
@@ -26,6 +26,8 @@ const STEPS: Record<'pickup' | 'delivery', OrderStatus[]> = {
   pickup: ['received', 'accepted', 'preparing', 'ready', 'completed'],
   delivery: ['received', 'accepted', 'preparing', 'ready', 'out_for_delivery', 'completed'],
 };
+/** The headline of an order that ended without food: plain words instead of the cheerful ones. */
+const ENDED_AS: Partial<Record<OrderStatus, string>> = { rejected: 'This order was not accepted', expired: 'This order was not accepted', cancelled: 'This order was cancelled', no_show: 'This order was not picked up' };
 const deviceTz = Intl.DateTimeFormat().resolvedOptions().timeZone;
 /** Times read as the restaurant's clock, as they did at checkout; the device's until the restaurant is known. */
 function useRestaurantTz() {
@@ -34,7 +36,8 @@ function useRestaurantTz() {
 }
 function useToken() {
   const [token, setToken] = useState(() => readTrackingToken(location.hash));
-  useEffect(() => { const on = () => setToken(readTrackingToken(location.hash)); window.addEventListener('hashchange', on); return () => window.removeEventListener('hashchange', on); }, []);
+  // The website's own links change the address without a hashchange: listen to both.
+  useEffect(() => { const on = () => setToken(readTrackingToken(location.hash)); const off = onNavigate(on); window.addEventListener('hashchange', on); return () => { off(); window.removeEventListener('hashchange', on); }; }, []);
   return token;
 }
 /** Follows the order; in a demo, refreshes as soon as the dashboard (this tab or another) changes it. */
@@ -52,13 +55,13 @@ export function OrderPlaced() {
     <div className="track">
       <div className="track-in">
         <div>
-          <h1 className="h-big">We have your order</h1>
+          <h1 className="h-big">{(o && ENDED_AS[o.status]) ?? 'We have your order'}</h1>
           {t.status === 'loading' && <p role="status" className="lead">Loading your order…</p>}
           {t.status === 'not_found' && <NotFound />}
           {o && (
             <>
               <p className="order-code h-mid">Order {o.code}</p>
-              <p className="status-line lead">{o.status === 'received' ? `${o.business.name} will confirm it shortly${o.acceptanceDeadline ? `, by ${timeIn(o.acceptanceDeadline, tz)}` : ''}.` : `${STATUS[o.status]}.`}</p>
+              <p className="status-line lead">{o.status === 'received' ? `${o.business.name} will confirm it shortly${o.acceptanceDeadline ? `, by ${timeIn(o.acceptanceDeadline, tz)}` : ''}.` : `${say(o.status, o.method)}.${FINAL_BAD.includes(o.status) && o.reason && REASON[o.reason] ? ` ${REASON[o.reason]}` : ''}`}</p>
               <p className="track-actions">
                 <Link to={trackingPath(token, '/track')} className="btn btn--big">Track this order</Link>
                 {__RESTAURANT_MODE__ === 'demo' && <Link to="/admin#/orders" className="text-btn">View demo dashboard</Link>}
